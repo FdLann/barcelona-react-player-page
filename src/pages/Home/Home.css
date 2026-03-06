@@ -1,0 +1,41 @@
+h1 {
+  text-align: center;
+  color: #000;
+  margin: 0;
+  padding: 0;
+}
+
+.logo-gambar {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 10rem;
+  object-fit: cover;
+}
+
+.filter-tombol {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.filter-tombol button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #103ec7;
+  color: #fff;
+  cursor: pointer;
+}
+
+.filter-tombol button.aktif {
+  background-color: yellow;
+  color: #000;
+}
+
+.daftar-pemain {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
