@@ -18,7 +18,7 @@ function ModalPemain(props) {
 
           <h2>{props.pemain.nama}</h2>
           <p>Posisi: {props.pemain.posisi}</p>
-          <p>No Punggung: {props.pemain.nomorPunggung}</p>
+          <p>No Punggung: {props.pemain.nomor_punggung}</p>
           <p>Negara: {props.pemain.negara}</p>
         </div>
       </div>

@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import "./Tentang.css";
 
 const Tentang = () => {
   const [tim, setTim] = useState(null);
@@ -16,12 +17,25 @@ const Tentang = () => {
   if (!tim) return <p>Loading...</p>;
 
   return (
-    <div>
-      <h1>{tim.strTeam}</h1>
-      <img src={tim.strBadge} alt="Logo Barcelona" />
-      <p>Stadion: {tim.strStadium}</p>
-      <p>Berdiri: {tim.intFormedYear}</p>
-      <p>{tim.strDescriptionEN}</p>
+    <div className="tentang-container">
+      <h1 className="judul">{tim.strTeam}</h1>
+      <p className="deskripsi">{tim.strDescriptionEN?.slice(0, 900)}...</p>
+
+      <div className="coach-section">
+        <div className="coach-card">
+          <img src={tim.strBadge} alt="Logo Barcelona" className="coach-img" />
+
+          <div className="coach-content">
+            <h3>{tim.strTeam}</h3>
+            <p className="role">{tim.strLeague}</p>
+
+            <div className="coach-year">
+              <span>🏟 {tim.strStadium}</span>
+              <span>📅 {tim.intFormedYear}</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   );
 };
